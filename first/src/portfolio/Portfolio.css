@@ -1,0 +1,347 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Heading */
+.heading {
+    background-color: #111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #00d9ff;
+}
+
+.heading h1 {
+    color: #00d9ff;
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+
+/* Introduction Section */
+.introduction {
+    min-height: 450px;
+    padding: 60px 10%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+    background: linear-gradient(120deg, #080808, #151515);
+}
+
+.introduction h1 {
+    color: #00d9ff;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.introduction p {
+    width: 55%;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #ccc;
+    text-align: justify;
+}
+
+.introduction img {
+    width: 280px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #00d9ff;
+    position: absolute;
+    right: 12%;
+    top: 50%;
+    transform: translateY(-50%);
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.2);
+}
+
+/* Education Section */
+.Education {
+    padding: 60px 8%;
+    background-color: #0c0c0c;
+}
+
+.Education > h1 {
+    text-align: center;
+    color: #00d9ff;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.btech,
+.intermediate,
+.ssc {
+    display: inline-block;
+    vertical-align: top;
+    width: 31%;
+    min-height: 170px;
+    margin: 1%;
+    padding: 25px;
+    background-color: #181818;
+    border: 1px solid #333;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.btech:hover,
+.intermediate:hover,
+.ssc:hover {
+    transform: translateY(-8px);
+    border-color: #00d9ff;
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.15);
+}
+
+.Education h2 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.Education p {
+    color: #ccc;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Technical Skills */
+.skills {
+    margin-top: 65px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Technical Skills Main Heading */
+.skills > h1 {
+    flex-basis: 100%;
+    width: 100%;
+    text-align: center;
+    color: #00d9ff;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Individual Skill Names */
+.skills .html h1,
+.skills .css h1,
+.skills .js h1,
+.skills .boot h1 {
+    font-size: 19px;
+    color: white;
+    margin: 0;
+}
+
+.html,
+.css,
+.js,
+.boot {
+    width: 190px;
+    height: 190px;
+    background-color: #181818;
+    border: 1px solid #333;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s;
+}
+
+.html:hover,
+.css:hover,
+.js:hover,
+.boot:hover {
+    transform: translateY(-8px);
+    border-color: #00d9ff;
+    box-shadow: 0 0 15px rgba(0, 217, 255, 0.2);
+}
+
+.skills img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* Projects Section */
+.projects {
+    margin-top: 80px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.projects > h1 {
+    width: 100%;
+    text-align: center;
+    color: #00d9ff;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.pro1,
+.pro2,
+.pro3 {
+    width: 31%;
+    min-width: 230px;
+    background-color: #181818;
+    border: 1px solid #333;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.pro1:hover,
+.pro2:hover,
+.pro3:hover {
+    transform: translateY(-10px);
+    border-color: #00d9ff;
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.15);
+}
+
+.projects img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.projects h2 {
+    color: #00d9ff;
+    font-size: 20px;
+    margin: 20px 15px 12px;
+}
+
+.projects p {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 15px 15px;
+}
+
+.projects h3 {
+    color: #aaa;
+    font-size: 13px;
+    margin: 15px;
+    line-height: 1.6;
+}
+
+.projects a {
+    display: inline-block;
+    margin: 5px 15px;
+    padding: 10px 20px;
+    background-color: #00d9ff;
+    color: #080808;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.projects a:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Footer */
+.footer {
+    margin-top: 80px;
+    padding: 30px;
+    background-color: #181818;
+    text-align: center;
+    border-top: 2px solid #00d9ff;
+}
+
+.footer p {
+    display: inline-block;
+    margin: 10px 20px;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #00d9ff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+.footer p:last-child {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .introduction {
+        padding: 40px 7%;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .introduction p {
+        width: 100%;
+        text-align: center;
+    }
+
+    .introduction img {
+        position: static;
+        transform: none;
+        width: 230px;
+        height: 260px;
+    }
+
+    .btech,
+    .intermediate,
+    .ssc {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .pro1,
+    .pro2,
+    .pro3 {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .skills {
+        gap: 15px;
+    }
+
+    .html,
+    .css,
+    .js,
+    .boot {
+        width: 145px;
+        height: 155px;
+    }
+
+    .footer p {
+        display: block;
+    }
+}
